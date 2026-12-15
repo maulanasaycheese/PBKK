@@ -77,27 +77,5 @@ Meet 6/
    ```
 
 ## Dokumentasi Uji Coba
+<img width="1112" height="617" alt="Screenshot 2026-12-15 174504" src="https://github.com/user-attachments/assets/1afc98ab-80b3-425c-9295-4fe1be1af68a" />
 
-### 1. Koneksi SQL Server Berhasil di SSMS
-
-![Koneksi SSMS ke localhost SQLEXPRESS](Images/1.png)
-
-### 2. Database `StudentRegistrationDB` pada Object Explorer
-
-![Database StudentRegistrationDB](Images/2.png)
-
-### 3. Isi Tabel `Programs` dan Tabel `Students`
-
-![Tabel Programs dan Students](Images/3.png)
-
-### 4. Pengujian Constraint (`FOREIGN KEY` dan `UNIQUE`)
-
-![Pengujian constraint ditolak oleh SQL Server](Images/4.png)
-
-### 5. Hasil Query `INNER JOIN` (8 Data Mahasiswa)
-
-![Hasil query JOIN 8 data mahasiswa](Images/5.png)
-
-### 6. Aplikasi WPF Menampilkan Data dari SQL Server dengan Tampilan Baru
-
-![Aplikasi WPF Student Registration Manager dengan SQL Server](Images/6.png)
