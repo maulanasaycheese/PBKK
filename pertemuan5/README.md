@@ -103,31 +103,4 @@ Meet 5/
 \`\`\`
 
 ## Dokumentasi Uji Coba
-
-### 1. Menyimpan Data Pertama
-
-![Data pertama berhasil disimpan](Images/1.png)
-
-### 2. Menyimpan Data Kedua
-
-![Data kedua berhasil disimpan](Images/2.png)
-
-### 3. Menyimpan Data Ketiga
-
-![Data ketiga berhasil disimpan](Images/3.png)
-
-### 4. Memilih Data untuk Diperbarui
-
-![Data dipilih untuk update](Images/4.png)
-
-### 5. Konfirmasi Update Berhasil
-
-![Update data berhasil](Images/5.png)
-
-### 6. Konfirmasi Penghapusan
-
-![Konfirmasi penghapusan data](Images/6.png)
-
-### 7. Hasil Setelah Data Dihapus
-
-![Data setelah penghapusan](Images/7.png)
+<img width="1468" height="1050" alt="student_registration_mockup_ungu_cyan" src="https://github.com/user-attachments/assets/ade55049-90b5-40aa-9454-861b8c21a0ce" />
