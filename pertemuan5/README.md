@@ -17,7 +17,6 @@ Fokus tugas ini adalah menerapkan MVVM pada aplikasi WPF, dengan pembagian tangg
 
 Alur kerja aplikasi secara ringkas:
 
-\`\`\`text
 Pengguna
     |
     v
@@ -32,7 +31,6 @@ MahasiswaViewModel
     |    Mahasiswa Model
     |
     +--> Validasi dan notifikasi
-\`\`\`
 
 ## Fitur Aplikasi
 
