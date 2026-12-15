@@ -17,24 +17,5 @@ Program desktop berbasis WPF untuk mengelola pencatatan data mahasiswa secara se
 
 ## Hasil Pengujian
 
-Pengujian dilakukan terhadap alur validasi form, penyimpanan data, pengosongan form, dan penghapusan data terpilih.
+<img width="2000" height="1300" alt="Main" src="https://github.com/user-attachments/assets/785ebfd1-e238-422a-b85b-df97bbeb4fba" />
 
-1. Peringatan validasi tampil saat kolom NIM masih kosong.
-
-	![Validasi NIM](../Images/Screenshot%202026-10-07%20004146.png)
-
-2. Form telah terisi dengan data mahasiswa.
-
-	![Form terisi](../Images/Screenshot%202026-10-07%20004529.png)
-
-3. Data tampil pada ListBox, dan penghitung bertambah menjadi dua mahasiswa.
-
-	![Data mahasiswa](../Images/Screenshot%202026-10-07%20004623.png)
-
-4. Notifikasi konfirmasi muncul setelah data tersimpan.
-
-	![Konfirmasi penyimpanan](../Images/Screenshot%202026-10-07%20004741.png)
-
-5. Setelah salah satu data dipilih dan dihapus, jumlah data berkurang sesuai.
-
-	![Data setelah dihapus](../Images/Screenshot%202026-10-07%20004844.png)
