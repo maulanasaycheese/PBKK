@@ -16,7 +16,7 @@ Fokus tugas ini adalah menerapkan MVVM pada aplikasi WPF, dengan pembagian tangg
 5. **RelayCommand** menjembatani tombol pada XAML dengan aksi di ViewModel, tanpa perlu event handler di code-behind.
 
 Alur kerja aplikasi secara ringkas:
-
+```
 Pengguna
     |
     v
@@ -31,14 +31,14 @@ MahasiswaViewModel
     |    Mahasiswa Model
     |
     +--> Validasi dan notifikasi
-
+```
 ## Fitur Aplikasi
 
 - Mengisi NIM, nama mahasiswa, program studi, dan jenis kelamin.
-- Menampilkan seluruh data lewat \`DataGrid\`.
+- Menampilkan seluruh data lewat `DataGrid`.
 - Menyimpan data mahasiswa baru.
 - Memilih baris pada tabel untuk menampilkan ulang isinya di form.
-- Memperbarui data terpilih melalui tombol \`Update\`.
+- Memperbarui data terpilih melalui tombol `Update`.
 - Menghapus data disertai konfirmasi.
 - Mengosongkan kembali isian form (Reset).
 - Mencari data berdasarkan NIM, nama, atau program studi.
@@ -52,29 +52,29 @@ Pada Meet 5, tampilan, data, dan logika dipisahkan dengan jelas mengikuti pola M
 
 ### Model
 
-\`Models/Mahasiswa.cs\` merepresentasikan satu data mahasiswa, mencakup NIM, nama, program studi, dan jenis kelamin, serta menyediakan fungsi pencarian sederhana.
+`Models/Mahasiswa.cs` merepresentasikan satu data mahasiswa, mencakup NIM, nama, program studi, dan jenis kelamin, serta menyediakan fungsi pencarian sederhana.
 
 ### View
 
-\`MainWindow.xaml\` memuat seluruh elemen tampilan seperti \`TextBox\`, \`ComboBox\`, \`DataGrid\`, dan \`Button\`. Tidak ada logika CRUD yang ditulis langsung di XAML.
+`MainWindow.xaml` memuat seluruh elemen tampilan seperti `TextBox`, `ComboBox`, `DataGrid`, dan `Button`. Tidak ada logika CRUD yang ditulis langsung di XAML.
 
 ### ViewModel
 
-\`ViewModels/MahasiswaViewModel.cs\` menjadi pusat logika aplikasi: mengelola properti form lewat \`INotifyPropertyChanged\`, menyiapkan data untuk \`DataGrid\`, menjalankan validasi, operasi CRUD, pencarian, serta penghitung data.
+`ViewModels/MahasiswaViewModel.cs` menjadi pusat logika aplikasi: mengelola properti form lewat `INotifyPropertyChanged`, menyiapkan data untuk `DataGrid`, menjalankan validasi, operasi CRUD, pencarian, serta penghitung data.
 
-\`ViewModels/RelayCommand.cs\` mengimplementasikan \`ICommand\` agar tombol pada UI bisa langsung memanggil method di ViewModel melalui binding.
+`ViewModels/RelayCommand.cs` mengimplementasikan `ICommand` agar tombol pada UI bisa langsung memanggil method di ViewModel melalui binding.
 
 ### Repository
 
-\`Data/MahasiswaRepository.cs\` memisahkan operasi terhadap koleksi data dari ViewModel. Untuk saat ini data masih disimpan di memory, sesuai cakupan praktikum. Jika suatu saat dibutuhkan, database SQL bisa ditambahkan tanpa harus mengubah bagian tampilan.
+`Data/MahasiswaRepository.cs` memisahkan operasi terhadap koleksi data dari ViewModel. Untuk saat ini data masih disimpan di memory, sesuai cakupan praktikum. Jika suatu saat dibutuhkan, database SQL bisa ditambahkan tanpa harus mengubah bagian tampilan.
 
 ### Code-behind
 
-\`MainWindow.xaml.cs\` hanya bertugas membuat instance \`MahasiswaRepository\` dan menjadikan \`MahasiswaViewModel\` sebagai \`DataContext\`. Dengan begitu, code-behind tidak menyimpan logika bisnis apa pun.
+`MainWindow.xaml.cs` hanya bertugas membuat instance `MahasiswaRepository` dan menjadikan `MahasiswaViewModel` sebagai `DataContext`. Dengan begitu, code-behind tidak menyimpan logika bisnis apa pun.
 
 ## Struktur Project
 
-\`\`\`text
+```text
 Meet 5/
 ├── README.md
 ├── Images/
@@ -98,7 +98,7 @@ Meet 5/
     │   ├── MahasiswaViewModel.cs
     │   └── RelayCommand.cs
     └── StudentRegistrationApp.csproj
-\`\`\`
+```
 
 ## Dokumentasi Uji Coba
 <img width="1468" height="1050" alt="student_registration_mockup_ungu_cyan" src="https://github.com/user-attachments/assets/ade55049-90b5-40aa-9454-861b8c21a0ce" />
