@@ -149,7 +149,8 @@ Pada `resources/views/belajar/sapa.blade.php`, data ditampilkan melalui Blade:
 
 Alamat `/sapa/Harits` menampilkan **Halo, Harits!**. Ganti segmen terakhir URL untuk mencoba nama lain, misalnya `/sapa/Leyan%20Harits`. Parameter ini menerima satu segmen; garis miring memisahkan segmen URL.
 
-![Parameter nama ditampilkan di view](Images/04-parameter-nama.png)
+<img width="1030" height="451" alt="Screenshot 2026-12-16 205815" src="https://github.com/user-attachments/assets/1247d48d-9119-450c-a73f-55bfd9b9f3d3" />
+
 
 ## Alur program
 
