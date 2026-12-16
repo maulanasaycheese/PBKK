@@ -22,7 +22,7 @@ Latihan ini memperkenalkan pembuatan halaman sederhana dengan Laravel. Aplikasi 
 | Hello World | `/` menampilkan view `hello.blade.php` |
 | Route langsung | `/pesan` mengembalikan string dari closure |
 | Controller dan view | `/salam` memanggil `BelajarController::salam()` |
-| Data ke view | `/sapa/Harits` mengirim nama dari URL ke Blade |
+| Data ke view | `/sapa/Maul` mengirim nama dari URL ke Blade |
 
 ## Struktur berkas
 
@@ -147,7 +147,7 @@ Pada `resources/views/belajar/sapa.blade.php`, data ditampilkan melalui Blade:
 <h1>Halo, {{ $nama }}!</h1>
 ```
 
-Alamat `/sapa/Harits` menampilkan **Halo, Maul!**. Ganti segmen terakhir URL untuk mencoba nama lain, misalnya `/sapa/Maul`. Parameter ini menerima satu segmen; garis miring memisahkan segmen URL.
+Alamat `/sapa/Maul` menampilkan **Halo, Maul!**. Ganti segmen terakhir URL untuk mencoba nama lain, misalnya `/sapa/Maul`. Parameter ini menerima satu segmen; garis miring memisahkan segmen URL.
 
 <img width="1030" height="451" alt="Screenshot 2026-12-16 205815" src="https://github.com/user-attachments/assets/1247d48d-9119-450c-a73f-55bfd9b9f3d3" />
 
@@ -158,7 +158,7 @@ Alamat `/sapa/Harits` menampilkan **Halo, Maul!**. Ganti segmen terakhir URL unt
 GET /              -> Route::view            -> hello.blade.php
 GET /pesan         -> closure                -> string respons
 GET /salam         -> controller salam()     -> belajar/salam.blade.php
-GET /sapa/Harits    -> controller sapa(nama)  -> belajar/sapa.blade.php
+GET /sapa/Maul    -> controller sapa(nama)  -> belajar/sapa.blade.php
 ```
 
 Router menentukan penanganan URL. Controller memilih view dan menyiapkan data. View membentuk HTML yang diterima browser. Model belum digunakan dalam latihan ini.
