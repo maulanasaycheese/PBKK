@@ -36,16 +36,16 @@ Berikut tampilan aplikasi yang dijalankan secara lokal, termasuk halaman publik 
     <th>Katalog acara</th>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/homepage-restyle-preview.png" alt="Homepage TIKETIN dengan pencarian dan acara pilihan" width="420"></td>
-    <td><img src="docs/screenshots/event-catalog-restyle-preview.jpg" alt="Katalog acara TIKETIN dengan pencarian dan daftar acara" width="420"></td>
+    <td><img src="docs/screenshots/homepage-restyled-preview.png" alt="Homepage TIKETIN dengan pencarian dan acara pilihan" width="420"></td>
+    <td><img src="docs/screenshots/event-catalog-restyled-preview.jpg" alt="Katalog acara TIKETIN dengan pencarian dan daftar acara" width="420"></td>
   </tr>
   <tr>
     <th>Detail acara</th>
     <th>Dashboard admin</th>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/event-detail-restyle-preview.jpg" alt="Detail acara dengan jadwal, lokasi, dan kategori tiket" width="420"></td>
-    <td><img src="docs/screenshots/admin-dashboard-restyle-preview.jpg" alt="Dashboard admin dengan ringkasan acara dan booking" width="420"></td>
+    <td><img src="docs/screenshots/event-detail-restyled-preview.jpg" alt="Detail acara dengan jadwal, lokasi, dan kategori tiket" width="420"></td>
+    <td><img src="docs/screenshots/admin-dashboard-restyled-preview.jpg" alt="Dashboard admin dengan ringkasan acara dan booking" width="420"></td>
   </tr>
 </table>
 
