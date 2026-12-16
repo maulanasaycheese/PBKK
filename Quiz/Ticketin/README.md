@@ -5,7 +5,6 @@
 ---
 
 <div align="center">
-  <img src="docs/tiketin-overview.svg" alt="TIKETIN — ruang untuk cerita" width="100%">
 
   <p><strong>Temukan ruang. Bawa pulang cerita.</strong></p>
   <p>Aplikasi pemesanan tiket acara berbasis CodeIgniter 4 · PHP · MySQL</p>
@@ -51,7 +50,7 @@ Berikut tampilan aplikasi yang dijalankan secara lokal, termasuk halaman publik 
 
 ## Gambaran alur
 
-![Alur booking: pilih acara, tahan stok, konfirmasi pembayaran, terbitkan QR, check-in](docs/booking-flow.svg)
+![Alur booking: pilih acara, tahan stok, konfirmasi pembayaran, terbitkan QR, check-in]
 
 1. Customer menjelajahi acara dan memilih kategori serta jumlah tiket.
 2. Sistem membuat booking, menyimpan snapshot harga, dan menahan stok selama 15 menit di dalam transaksi database.
@@ -85,7 +84,7 @@ Berikut tampilan aplikasi yang dijalankan secara lokal, termasuk halaman publik 
 
 ## Visual & model data
 
-![Relasi data MVP TIKETIN](docs/data-model.svg)
+![Relasi data MVP TIKETIN]
 
 Skema memuat 11 tabel: `roles`, `users`, `event_categories`, `events`, `ticket_categories`, `bookings`, `booking_items`, `payments`, `e_tickets`, `check_ins`, dan `event_officers`. Foreign key, unique code/token, indeks status/relasi, snapshot harga, serta transaksi untuk perubahan stok mendukung konsistensi alur.
 
